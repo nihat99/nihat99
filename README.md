@@ -13,7 +13,8 @@ I build developer tools for blockchain infrastructure and contribute fixes to SD
 
 ## Selected upstream contributions
 
-- **Fhenix Docs** · Proposed a docs CI fix that accepts a deliberate CoFHE contracts version pin and still flags missing releases and version drift. [PR #139](https://github.com/FhenixProtocol/fhenix-docs/pull/139)
+- **Citrea** · Proposed aligning contributor setup with CI, including how to initialize contract dependencies and run Forge from the correct directory. [PR #3380](https://github.com/chainwayxyz/citrea/pull/3380)
+- **Fhenix Docs** · Proposed fixes for a deliberate CoFHE version pin and for an MDX linter that misread nested code fences. [PR #139](https://github.com/FhenixProtocol/fhenix-docs/pull/139) · [PR #141](https://github.com/FhenixProtocol/fhenix-docs/pull/141)
 - **Sorella Angstrom** · Proposed validating endpoint-to-builder mappings in the node delivery analyzer before it opens journal files. Added CLI regression tests. [PR #686](https://github.com/SorellaLabs/angstrom/pull/686)
 - **Commonware Alto** · Proposed a Grafana query fix for block finalization intervals during stalls and validator restarts. Verified with six Prometheus scenarios. [PR #213](https://github.com/commonwarexyz/alto/pull/213)
 - **FLOP TCLK** · Proposed Testnet and Devnet setup corrections for the FLOP settlement rail. Verified the chain identities and ran the workspace tests. [PR #257](https://github.com/flop-labs/tclk/pull/257)
