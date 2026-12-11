@@ -13,6 +13,8 @@ I build developer tools for blockchain infrastructure and contribute fixes to SD
 
 ## Selected upstream contributions
 
+- **Spire Labs** · Proposed making the DA Builder sample setup reproducible. Verified that a clean clone initializes all five pinned submodules, including three nested ones. [PR #2](https://github.com/spire-labs/da-builder-sample-integration/pull/2)
+- **Symbiotic** · Proposed pinning exported logo URLs to the same Git revision as the metadata. Compared exports against the previous behavior using a non-default branch fixture. [PR #90](https://github.com/symbioticfi/metadata-validation-scripts/pull/90)
 - **Citrea** · Proposed aligning contributor setup with CI, including how to initialize contract dependencies and run Forge from the correct directory. [PR #3380](https://github.com/chainwayxyz/citrea/pull/3380)
 - **Fhenix Docs** · Proposed fixes for a deliberate CoFHE version pin and for an MDX linter that misread nested code fences. [PR #139](https://github.com/FhenixProtocol/fhenix-docs/pull/139) · [PR #141](https://github.com/FhenixProtocol/fhenix-docs/pull/141)
 - **Sorella Angstrom** · Proposed validating endpoint-to-builder mappings in the node delivery analyzer before it opens journal files. Added CLI regression tests. [PR #686](https://github.com/SorellaLabs/angstrom/pull/686)
