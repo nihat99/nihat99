@@ -13,6 +13,8 @@ I build developer tools for blockchain infrastructure and contribute fixes to SD
 
 ## Selected upstream contributions
 
+- **Wire Network** · Proposed fixes for package layout checks that missed Unicode paths and for CI notifications that could wait indefinitely for a webhook. Verified the layout change in temporary Git repositories and the notification change against a local HTTP receiver. [Wire Tools PR #231](https://github.com/Wire-Network/wire-tools-ts/pull/231) · [Notification Action PR #2](https://github.com/Wire-Network/notification-action/pull/2)
+- **Quantus Network** · Proposed documenting local indexer setup around the existing npm workflow, PostgreSQL and Hasura. Checked the configuration and ran the 269-test suite. [PR #15](https://github.com/Quantus-Network/quantus-subsquid-public/pull/15)
 - **Spire Labs** · Proposed making the DA Builder sample setup reproducible. Verified that a clean clone initializes all five pinned submodules, including three nested ones. [PR #2](https://github.com/spire-labs/da-builder-sample-integration/pull/2)
 - **Symbiotic** · Proposed pinning exported logo URLs to the same Git revision as the metadata. Compared exports against the previous behavior using a non-default branch fixture. [PR #90](https://github.com/symbioticfi/metadata-validation-scripts/pull/90)
 - **Citrea** · Proposed aligning contributor setup with CI, including how to initialize contract dependencies and run Forge from the correct directory. [PR #3380](https://github.com/chainwayxyz/citrea/pull/3380)
