@@ -26,6 +26,8 @@ I build tools that find bugs in cryptographic code before attackers do: under-co
 - **Wire Network** · Package layout checks that missed Unicode paths, and CI notifications that could wait forever for a webhook. [PR #231](https://github.com/Wire-Network/wire-tools-ts/pull/231) · [PR #2](https://github.com/Wire-Network/notification-action/pull/2)
 - **GenLayerPY** · `eth_estimateGas` chain ID format fix with a regression test. [PR #143](https://github.com/genlayerlabs/genlayer-py/pull/143)
 - **Symbiotic** · Pin exported logo URLs to the same Git revision as the metadata. [PR #90](https://github.com/symbioticfi/metadata-validation-scripts/pull/90)
+- **Calimero** · Proposed correcting the local KV Store startup commands. Built the docs and verified the command sequence with a template fixture. [Open PR #63](https://github.com/calimero-network/documentation/pull/63)
+- **Canopy** · Proposed separating the Docker localnet startup examples into copyable command blocks and checked their failure behavior with a stub Make command. [Open PR #665](https://github.com/canopy-network/canopy/pull/665)
 
 ## Focus
 
