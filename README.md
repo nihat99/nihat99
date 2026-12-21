@@ -28,6 +28,8 @@ I build tools that find bugs in cryptographic code before attackers do: under-co
 - **Symbiotic** · Pin exported logo URLs to the same Git revision as the metadata. [PR #90](https://github.com/symbioticfi/metadata-validation-scripts/pull/90)
 - **Calimero** · Proposed correcting the local KV Store startup commands. Built the docs and verified the command sequence with a template fixture. [Open PR #63](https://github.com/calimero-network/documentation/pull/63)
 - **Canopy** · Proposed separating the Docker localnet startup examples into copyable command blocks and checked their failure behavior with a stub Make command. [Open PR #665](https://github.com/canopy-network/canopy/pull/665)
+- **Canton Quickstart** · Proposed linking the Vagrant setup from the root README and documenting the working directory for Make commands inside the VM. [Draft PR #429](https://github.com/digital-asset/cn-quickstart/pull/429)
+- **Herodotus Diorama** · Proposed documenting that the staging deployment is paused, including for manual workflow runs. [Draft PR #13](https://github.com/HerodotusDev/Diorama/pull/13)
 
 ## Focus
 
