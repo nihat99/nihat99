@@ -30,6 +30,7 @@ I build tools that find bugs in cryptographic code before attackers do: under-co
 - **Canopy** · Proposed separating the Docker localnet startup examples into copyable command blocks and checked their failure behavior with a stub Make command. [Open PR #665](https://github.com/canopy-network/canopy/pull/665)
 - **Canton Quickstart** · Proposed linking the Vagrant setup from the root README and documenting the working directory for Make commands inside the VM. [Draft PR #429](https://github.com/digital-asset/cn-quickstart/pull/429)
 - **Herodotus Diorama** · Proposed documenting that the staging deployment is paused, including for manual workflow runs. [Draft PR #13](https://github.com/HerodotusDev/Diorama/pull/13)
+- **Taiko and Ponder** · Proposed correcting the Grafana port variable for Taiko mainnet and Hoodi, and verified the Ponder Quickstart commands from the generated project directory. [Taiko draft #34](https://github.com/taikoxyz/taiko-docs/pull/34) · [Ponder draft #2543](https://github.com/ponder-sh/ponder/pull/2543)
 
 ## Focus
 
