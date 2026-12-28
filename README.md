@@ -21,28 +21,23 @@ I build tools that find bugs in cryptographic code before attackers do: under-co
 | [EVM RPC Check](https://github.com/nihat99/evm-rpc-check) | Verifies an RPC endpoint against the expected chain ID and genesis hash, with an optional contract bytecode check. |
 | [FLOP Testnet Status](https://github.com/nihat99/flop-testnet-status) | Checks testnet identity and reports the finalized block and runtime version through read-only RPC calls. |
 
-## Upstream pull requests (open, in review)
+## Upstream pull requests
 
-These pull requests are open and awaiting maintainer review. None has been merged yet.
+### Merged
+
+- **AppliedPQC awesome-pqc** · Added [mldsa-fips204-difftest](https://github.com/nihat99/mldsa-fips204-difftest) to the **Test vectors and conformance** section. [PR #99](https://github.com/AppliedPQC/awesome-pqc/pull/99)
+
+### Open
+
+These pull requests are open and awaiting maintainer review.
 
 - **Commonware** · Gate `aws-lc-rs` / `aws-lc-sys` on `std` across `commonware-cryptography`, `ml-dsa`, and `ml-kem` so `no_std` + `alloc` builds on x86_64 and AArch64 use pure-Rust backends (fixes audit issues `#6648` and `#6649`). [PR #6760](https://github.com/commonwarexyz/monorepo/pull/6760)
 - **TACEO co-snarks** · Match Circom 2.x shift semantics for negative and `> usize::MAX` shifts across `plain`, `rep3`, and `shamir` MPC VM drivers (BN254 and BLS12-381). [PR #640](https://github.com/TaceoLabs/co-snarks/pull/640)
-- **ZisK** · Emit `halt_with_error` instead of panicking on disabled RISC-V extension encodings and trailing incomplete 32-bit parcels in `riscv2zisk` when ELFs have separate `PT_LOAD` segments. [PR #1596](https://github.com/0xPolygonHermez/zisk/pull/1596)
+- **OpenVM** · Make recursion trace generation and proofs deterministic across runs and CPU/GPU backends by canonically ordering trace records and comparing canonical field elements. [PR #3222](https://github.com/openvm-org/openvm/pull/3222)
+- **Fhenix** · Bump default `revokerData` past `revokeAllAt` after `revokeAllExisting`, so newly created ACPs are not immediately treated as revoked. [cofhesdk PR #597](https://github.com/FhenixProtocol/cofhesdk/pull/597)
+- **Fhenix** · Add paginated enumeration to `ACPShareRegistry` and cap `sharesFor`, preventing unbounded reads from breaking incoming-share discovery. [cofhe-contracts PR #215](https://github.com/FhenixProtocol/cofhe-contracts/pull/215)
 - **Pod Network** · Ceiling-align sell limit prices to the tick in the TypeScript SDK, and decode node `CommitteeResponse` and plain `eth_getLogs` payloads in the Rust SDK. [PR #401](https://github.com/podnetwork/pod-sdk/pull/401) · [PR #402](https://github.com/podnetwork/pod-sdk/pull/402)
-- **Alpen Labs (Strata Bridge)** · Upgrade `hickory-resolver` to `0.26.4` and add regression tests for macOS scoped IPv6 DNS nameservers at startup. [PR #1093](https://github.com/alpenlabs/strata-bridge/pull/1093)
-- **Fhenix** · Fix `cofhesdk` encrypted client edge cases and `cofhe-contracts` `blockTag` NatSpec and test coverage. [cofhesdk PR #597](https://github.com/FhenixProtocol/cofhesdk/pull/597) · [cofhe-contracts PR #215](https://github.com/FhenixProtocol/cofhe-contracts/pull/215)
-- **OpenVM** · Fix issue `#3182` in `openvm`. [PR #3222](https://github.com/openvm-org/openvm/pull/3222)
-- **RISE Node** · Reported a Docker shutdown hint that omitted the environment files operators need. [PR #67](https://github.com/risechain/rise-node/pull/67) is still open; the maintainers later fixed the hint in [PR #68](https://github.com/risechain/rise-node/pull/68), which notes that it supersedes #67.
-- **Sorella Angstrom** · Validate endpoint-to-builder mappings in the node delivery analyzer before it opens journal files, with CLI regression tests. [PR #686](https://github.com/SorellaLabs/angstrom/pull/686)
-- **Commonware Alto** · Guard the Grafana query for block finalization intervals during stalls and validator restarts, checked with six Prometheus scenarios. [PR #213](https://github.com/commonwarexyz/alto/pull/213)
-- **Wire Network** · Package layout checks that missed Unicode paths, and CI notifications that could wait forever for a webhook. [PR #231](https://github.com/Wire-Network/wire-tools-ts/pull/231) · [PR #2](https://github.com/Wire-Network/notification-action/pull/2)
-- **GenLayerPY** · `eth_estimateGas` chain ID format fix with a regression test. [PR #143](https://github.com/genlayerlabs/genlayer-py/pull/143)
-- **Symbiotic** · Pin exported logo URLs to the same Git revision as the metadata. [PR #90](https://github.com/symbioticfi/metadata-validation-scripts/pull/90)
-- **Calimero** · Correct the local KV Store startup commands, with the command sequence checked against a template fixture. [PR #63](https://github.com/calimero-network/documentation/pull/63)
-- **Canopy** · Separate the Docker localnet startup examples into copyable command blocks. [PR #665](https://github.com/canopy-network/canopy/pull/665)
-- **Canton Quickstart** · Link the Vagrant setup from the root README and document the working directory for Make commands inside the VM. [Draft PR #429](https://github.com/digital-asset/cn-quickstart/pull/429)
-- **Herodotus Diorama** · Document that the staging deployment is paused, including for manual workflow runs. [Draft PR #13](https://github.com/HerodotusDev/Diorama/pull/13)
-- **Taiko and Ponder** · Correct the Grafana port variable for Taiko mainnet and Hoodi, and run the Ponder Quickstart commands from the generated project directory. [Taiko draft #34](https://github.com/taikoxyz/taiko-docs/pull/34) · [Ponder draft #2543](https://github.com/ponder-sh/ponder/pull/2543)
+- **ZisK** · Emit `halt_with_error` instead of panicking on disabled RISC-V extension encodings and trailing incomplete 32-bit parcels in `riscv2zisk` when ELFs have separate `PT_LOAD` segments. [PR #1596](https://github.com/0xPolygonHermez/zisk/pull/1596)
 
 ## Focus
 
